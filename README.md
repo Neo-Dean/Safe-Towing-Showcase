@@ -59,7 +59,7 @@ The Safe Towing website presents the service to customers, with pages for servic
 
 ### Entity Relationship Diagram (ERD)
 
-![Entity Relationship Diagram](assets/.png)
+![Entity Relationship Diagram](assets/erd.png)
 
 **Key design decisions**
 
